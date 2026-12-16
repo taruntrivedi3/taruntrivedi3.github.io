@@ -77,7 +77,7 @@ With a channel and pressure, the sellers settled on keeping their prices steady 
 
 The largest flaw in this work is that such a method flags any sort of correlation/coordination amongst agents, which is not necessarily collusion. Better approaches might learn to predict what should be an expected move of an honest player and then look for coordination that deviates from this.
 
-## The work
+## Links
 
 - [Full paper (PDF)](https://pys8vc40ox3z7qxp.public.blob.vercel-storage.com/submissions/ai-collusion-research-sprint-2026-10-23-to-2026-10-25/report-11--WH3aFg6A5ySLUG33YWrxUWFinw9pV5.pdf)
 - [Code on GitHub](https://github.com/taruntrivedi3/collusion-detection)
