@@ -1,4 +1,4 @@
-# Research Sprint: Reading an Agent's Activations to See Which Instructions It Acts On
+# Research Sprint: Using Linear Probes to Predict Agent Compliance
 
 ## The problem
 
